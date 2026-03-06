@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO 網站描述與關鍵字 -->
+    <meta name="description" content="台灣大寬頻專屬業務高郁峰，提供高雄地區(鳳山、五甲、大寮、林園、大樹、大社、鳥松、仁武)光纖上網、第四台有線電視、智慧監視器申辦服務。專屬隱藏優惠、快速派工、售後專人服務，立即來電 0970-677-938 洽詢最划算方案！">
+    <meta name="keywords" content="台灣大寬頻, 台灣大寬頻業務, 高郁峰, 光纖上網, 第四台申辦, 數位有線電視, 監視器安裝, 家用網路, 網路申辦優惠, 高雄, 鳳山, 五甲, 大寮, 林園, 大樹, 大社, 鳥松, 仁武, 高雄網路, 鳳山網路, 五甲網路, 大寮網路, 林園網路, 大樹網路, 大社網路, 鳥松網路, 仁武網路, 鳳山第四台, 大寮第四台, HomeSecurity, 1G上網, 業務推薦">
+    <meta name="author" content="高郁峰">
+    
+    <!-- 社群分享 (Open Graph) 標籤 -->
+    <meta property="og:title" content="高郁峰 | 台灣大寬頻 專屬業務顧問">
+    <meta property="og:description" content="網路升級不卡關，找郁峰為您把關！提供高雄(鳳山/大寮/林園/仁武等)光纖上網、第四台、監視器最優惠方案。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://您的網站網址.com">
+    <!-- 建議未來可以加上 og:image 放您的專業照或宣傳圖 -->
+    
+    <title>高郁峰 | 台灣大寬頻 專屬業務顧問</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- 設定 Tailwind 自訂顏色 (使用具有活力且專業的橘/藍色調，呼應寬頻產業) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#005bac',
+                            orange: '#ff6600',
+                            light: '#f8fafc',
+                            dark: '#1e293b'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* 自訂漸層背景 */
+        .hero-gradient {
+            background: linear-gradient(135deg, #005bac 0%, #0082c8 100%);
+        }
+        /* 隱藏捲軸但保留捲動功能 */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- 導覽列 -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center gap-2 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <i data-lucide="wifi" class="text-brand-orange w-6 h-6"></i>
+                    <span class="font-bold text-xl text-brand-dark">台灣大寬頻 | 高郁峰</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#services" class="text-gray-600 hover:text-brand-blue font-medium transition-colors">服務項目</a>
+                    <a href="#advantages" class="text-gray-600 hover:text-brand-blue font-medium transition-colors">為什麼找我</a>
+                </div>
+                <div>
+                    <a href="tel:0970677938" class="inline-flex items-center gap-2 bg-brand-orange hover:bg-orange-600 text-white px-4 py-2 rounded-full font-bold shadow-md transition-transform hover:scale-105">
+                        <i data-lucide="phone" class="w-4 h-4"></i>
+                        <span>0970-677-938</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首頁英雄區塊 (Hero Section) -->
+    <section class="hero-gradient text-white pt-28 pb-20 lg:pt-36 lg:pb-28">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center gap-12">
+            <div class="flex-1 text-center lg:text-left">
+                <div class="inline-block bg-white/20 px-4 py-1.5 rounded-full text-sm font-medium tracking-wider mb-6 backdrop-blur-sm">
+                    專屬網路顧問・在地服務最用心
+                </div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                    網路升級不卡關，<br/>
+                    <span class="text-brand-orange">高郁峰</span> 為您把關！
+                </h1>
+                <p class="text-lg sm:text-xl text-blue-100 mb-8 max-w-2xl mx-auto lg:mx-0">
+                    不論是家用光纖上網、高畫質數位電視、還是店家專屬網路規劃，給我一通電話，為您量身打造最划算的專案！
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                    <a href="tel:0970677938" class="flex items-center justify-center gap-2 bg-brand-orange hover:bg-orange-600 text-white px-8 py-4 rounded-full font-bold text-lg shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
+                        <i data-lucide="phone-call" class="w-6 h-6"></i>
+                        立即來電申辦
+                    </a>
+                    <a href="https://lin.ee/uDhVp9h" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg backdrop-blur-sm transition-all">
+                        <i data-lucide="message-circle" class="w-6 h-6"></i>
+                        加 LINE 諮詢
+                    </a>
+                </div>
+            </div>
+            <div class="flex-1 w-full max-w-md lg:max-w-lg relative hidden md:block">
+                <!-- 裝飾用圖形 -->
+                <div class="absolute inset-0 bg-brand-orange rounded-full blur-3xl opacity-20 animate-pulse"></div>
+                <div class="relative bg-white p-8 rounded-3xl shadow-2xl text-center transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                    <div class="w-24 h-24 bg-gray-100 rounded-full mx-auto mb-4 flex items-center justify-center border-4 border-brand-blue">
+                        <i data-lucide="user" class="w-12 h-12 text-brand-blue"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-1">高郁峰</h3>
+                    <p class="text-brand-blue font-medium mb-4">台灣大寬頻 專屬業務</p>
+                    <div class="space-y-3 text-left bg-gray-50 p-4 rounded-xl">
+                        <div class="flex items-center gap-3 text-gray-600">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-500"></i>
+                            <span>隱藏版專屬優惠</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-gray-600">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-500"></i>
+                            <span>快速派工安裝</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-gray-600">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-green-500"></i>
+                            <span>售後服務找得到人</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服務項目 (Services) -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">全方位數位服務</h2>
+                <div class="w-20 h-1 bg-brand-orange mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">點擊下方服務卡片，查看最新官網優惠方案與詳細內容</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- 服務 1 -->
+                <div onclick="openModal('modal-internet')" class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all border border-gray-100 hover:border-brand-blue/50 cursor-pointer group hover:-translate-y-1 relative overflow-hidden">
+                    <div class="w-14 h-14 bg-blue-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors text-brand-blue">
+                        <i data-lucide="zap" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">光纖上網</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        穩定高速不卡頓，提供 120M 到 1G 多種速率選擇，追劇、打GAME、居家辦公首選。
+                    </p>
+                    <span class="text-brand-blue font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        查看方案詳情 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </span>
+                </div>
+                <!-- 服務 2 -->
+                <div onclick="openModal('modal-tv')" class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all border border-gray-100 hover:border-brand-orange/50 cursor-pointer group hover:-translate-y-1 relative overflow-hidden">
+                    <div class="w-14 h-14 bg-orange-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-brand-orange group-hover:text-white transition-colors text-brand-orange">
+                        <i data-lucide="tv" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">數位有線電視</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        上百台高畫質頻道，結合 Android 智慧機上盒，YouTube、Netflix 都能在電視直接看。
+                    </p>
+                    <span class="text-brand-orange font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        查看方案詳情 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </span>
+                </div>
+                <!-- 服務 3 -->
+                <div onclick="openModal('modal-camera')" class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all border border-gray-100 hover:border-green-500/50 cursor-pointer group hover:-translate-y-1 relative overflow-hidden">
+                    <div class="w-14 h-14 bg-green-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-green-500 group-hover:text-white transition-colors text-green-600">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">智慧防護監視器</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        手機 App 隨時監看，AI 影像防護，看顧長輩、寵物或店面安全，給您全天候的安心。
+                    </p>
+                    <span class="text-green-600 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        查看方案詳情 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </span>
+                </div>
+                <!-- 服務 4 -->
+                <div onclick="window.location.href='#contact'" class="bg-gray-50 rounded-2xl p-8 hover:shadow-xl transition-all border border-gray-100 hover:border-purple-500/50 cursor-pointer group hover:-translate-y-1 relative overflow-hidden">
+                    <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-purple-500 group-hover:text-white transition-colors text-purple-600">
+                        <i data-lucide="store" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">店家/企業專案</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed mb-4">
+                        專為營業場所設計的網路架構與 Wi-Fi 建置，企業福委會團購優惠，歡迎老闆直接洽詢。
+                    </p>
+                    <span class="text-purple-600 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        專人專案規劃 <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 為什麼找我 (Advantages) -->
+    <section id="advantages" class="py-20 bg-brand-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="flex-1">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6">為什麼申辦網路要找「業務」？</h2>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        直接打客服或到門市辦理當然可以，但透過專屬業務為您服務，您能享受到截然不同的 VIP 體驗：
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-brand-orange">
+                                <i data-lucide="piggy-bank" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900 mb-2">比官網更靈活的優惠方案</h4>
+                                <p class="text-gray-600">我們會根據您的實際需求（如預算、坪數、使用習慣）搭配最適合的隱藏版組合，幫您省荷包。</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-brand-blue">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900 mb-2">優先排程，快速安裝</h4>
+                                <p class="text-gray-600">由我親自為您追蹤工單進度，協調最快能到府安裝的時間，不用苦苦等待。</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-sm text-green-500">
+                                <i data-lucide="user-check" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold text-gray-900 mb-2">單一窗口，售後不孤單</h4>
+                                <p class="text-gray-600">日後網路有狀況、帳單有疑問，不用再打進客服聽語音，直接 LINE 我或打給我，馬上為您處理。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 右側金句卡片 (原形象照區塊已移除) -->
+                <div class="flex-1 w-full">
+                    <div class="bg-white p-10 rounded-3xl shadow-xl relative flex flex-col items-center justify-center min-h-[350px]">
+                        <div class="absolute -top-6 -right-6 bg-brand-orange text-white font-bold px-6 py-2 rounded-full shadow-lg transform rotate-3">
+                            省時・省錢・更安心
+                        </div>
+                        <div class="w-20 h-20 bg-blue-50 rounded-full flex items-center justify-center mb-6">
+                            <i data-lucide="thumbs-up" class="w-10 h-10 text-brand-blue"></i>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-2xl font-bold text-gray-800 mb-4 leading-relaxed">「把麻煩交給我，<br>把順暢的網路留給您。」</p>
+                            <p class="text-lg text-gray-500 font-medium">— 您的寬頻顧問 高郁峰</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡方式 (Contact CTA) -->
+    <section id="contact" class="py-20 bg-brand-dark text-white relative overflow-hidden">
+        <!-- 背景裝飾 -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-brand-blue rounded-full blur-3xl opacity-50 -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-64 h-64 bg-brand-orange rounded-full blur-3xl opacity-50 translate-y-1/2 -translate-x-1/2"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-5xl font-bold mb-6">準備好升級您的網路體驗了嗎？</h2>
+            <p class="text-xl text-gray-300 mb-12">現在就聯絡我，為您免費評估最划算的專案配置！</p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-stretch gap-6">
+                <!-- 撥打電話卡片 -->
+                <a href="tel:0970677938" class="group w-full sm:w-80 bg-white hover:bg-gray-50 text-brand-dark p-6 rounded-2xl shadow-xl transition-transform hover:-translate-y-2 flex flex-col items-center justify-center">
+                    <div class="w-16 h-16 bg-brand-orange/10 rounded-full flex items-center justify-center mb-4 group-hover:bg-brand-orange group-hover:text-white transition-colors text-brand-orange">
+                        <i data-lucide="smartphone" class="w-8 h-8"></i>
+                    </div>
+                    <div class="text-sm text-gray-500 font-bold mb-1">直接撥打專線</div>
+                    <div class="text-3xl font-black text-brand-dark">0970-677-938</div>
+                </a>
+
+                <!-- LINE 聯絡卡片 (加入 QR Code) -->
+                <div class="w-full sm:w-80 bg-white text-brand-dark p-6 rounded-2xl shadow-xl transition-transform hover:-translate-y-2 flex flex-col items-center justify-center">
+                    <img src="258459.jpg" alt="LINE QR Code" class="w-28 h-28 object-contain mb-3 rounded-xl border border-gray-100 p-1 shadow-sm">
+                    <div class="text-sm text-gray-500 font-bold mb-3">使用手機掃描，或點擊下方</div>
+                    <a href="https://lin.ee/uDhVp9h" target="_blank" rel="noopener noreferrer" class="w-full flex items-center justify-center gap-2 bg-[#00B900] hover:bg-[#009900] text-white px-6 py-2.5 rounded-full font-bold transition-colors shadow-md">
+                        <i data-lucide="message-square" class="w-5 h-5"></i>
+                        點此加為好友
+                    </a>
+                </div>
+            </div>
+            <p class="mt-8 text-sm text-gray-400">服務時間：週一至週日 09:00 - 22:00 (如未接聽可能在裝機，請留訊會盡快回覆)</p>
+        </div>
+    </section>
+
+    <!-- 頁尾 (Footer) -->
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+        <div class="max-w-6xl mx-auto px-4">
+            <p>&copy; 2024 高郁峰 台灣大寬頻專屬業務. All rights reserved.</p>
+            <p class="text-sm mt-2">（本網站為業務個人專屬網頁，詳細方案內容依台灣大寬頻官網公告為主）</p>
+        </div>
+    </footer>
+
+    <!-- 方案彈出視窗 (Modals) -->
+    <!-- 1. 光纖上網 Modal -->
+    <div id="modal-internet" class="fixed inset-0 bg-black/60 z-[100] hidden modal-overlay items-center justify-center p-4 backdrop-blur-sm transition-opacity">
+        <div class="bg-white rounded-2xl w-full max-w-4xl max-h-[90vh] overflow-y-auto shadow-2xl relative">
+            <button onclick="closeModal('modal-internet')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-800 bg-gray-100 hover:bg-gray-200 rounded-full p-2 transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="p-8">
+                <div class="flex items-center gap-4 mb-6 border-b pb-4">
+                    <div class="w-12 h-12 bg-brand-blue text-white rounded-xl flex items-center justify-center">
+                        <i data-lucide="zap" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-gray-900">光纖上網 優惠方案</h2>
+                </div>
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <!-- 方案 A -->
+                    <div class="border-2 border-gray-100 rounded-xl p-6 hover:border-brand-blue transition-colors relative">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">電競/多裝置首選</div>
+                        <h3 class="text-2xl font-extrabold text-center text-gray-900 mt-2">1G (1000M)</h3>
+                        <p class="text-center text-brand-blue font-bold my-2">Wi-Fi 6 飆網神器</p>
+                        <ul class="text-sm text-gray-600 space-y-3 mt-4">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>免費建置 Wi-Fi 6 無線網路</li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>免費租用 Mesh 分機 (視專案)</li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>適合透天厝、大坪數、重度遊戲玩家</li>
+                        </ul>
+                    </div>
+                    <!-- 方案 B -->
+                    <div class="border-2 border-brand-orange shadow-lg rounded-xl p-6 relative transform md:-translate-y-2">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-brand-orange text-white text-xs font-bold px-3 py-1 rounded-full">最熱銷推薦</div>
+                        <h3 class="text-2xl font-extrabold text-center text-gray-900 mt-2">500M</h3>
+                        <p class="text-center text-brand-orange font-bold my-2">影音娛樂首選</p>
+                        <ul class="text-sm text-gray-600 space-y-3 mt-4">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>免費建置 Wi-Fi 6 無線網路</li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>支援 4K 高畫質影音串流</li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>適合 4-5 人家庭、多台設備連線</li>
+                        </ul>
+                    </div>
+                    <!-- 方案 C -->
+                    <div class="border-2 border-gray-100 rounded-xl p-6 hover:border-brand-blue transition-colors">
+                        <h3 class="text-2xl font-extrabold text-center text-gray-900 mt-2">300M</h3>
+                        <p class="text-center text-gray-500 font-bold my-2">小家庭 高CP值</p>
+                        <ul class="text-sm text-gray-600 space-y-3 mt-4">
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>提供穩定 Wi-Fi 網路</li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>順暢瀏覽、視訊與一般影音</li>
+                            <li class="flex items-start gap-2"><i data-lucide="check" class="w-4 h-4 text-green-500 mt-0.5 shrink-0"></i>適合 2-3 人小家庭、一般上網需求</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-blue-50 p-4 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <p class="text-sm text-gray-600">※ 搭配「有線電視」或「合約轉換」另有業務專屬隱藏折扣！</p>
+                    <a href="tel:0970677938" class="shrink-0 bg-brand-blue hover:bg-blue-700 text-white px-6 py-2 rounded-full font-bold transition-colors flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i> 來電查詢底價
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. 數位有線電視 Modal -->
+    <div id="modal-tv" class="fixed inset-0 bg-black/60 z-[100] hidden modal-overlay items-center justify-center p-4 backdrop-blur-sm transition-opacity">
+        <div class="bg-white rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl relative">
+            <button onclick="closeModal('modal-tv')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-800 bg-gray-100 hover:bg-gray-200 rounded-full p-2 transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="p-8">
+                <div class="flex items-center gap-4 mb-6 border-b pb-4">
+                    <div class="w-12 h-12 bg-brand-orange text-white rounded-xl flex items-center justify-center">
+                        <i data-lucide="tv" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-gray-900">數位有線電視 方案</h2>
+                </div>
+                <div class="space-y-6 mb-8">
+                    <div class="flex flex-col md:flex-row gap-6 items-center">
+                        <div class="flex-1 space-y-4">
+                            <h3 class="text-xl font-bold text-gray-800 border-l-4 border-brand-orange pl-3">A1 智慧機上盒 (Android TV)</h3>
+                            <p class="text-gray-600">把家中電視升級成智慧電視！不僅能看上百台高畫質第四台，更能暢享網路影音。</p>
+                            <ul class="text-sm text-gray-600 space-y-2">
+                                <li class="flex items-center gap-2"><i data-lucide="youtube" class="w-4 h-4 text-red-500"></i> 內建 YouTube, Netflix, Disney+ 等熱門 App</li>
+                                <li class="flex items-center gap-2"><i data-lucide="mic" class="w-4 h-4 text-blue-500"></i> 支援藍牙語音遙控器「用說的就能找節目」</li>
+                                <li class="flex items-center gap-2"><i data-lucide="cast" class="w-4 h-4 text-gray-800"></i> 內建 Chromecast，手機畫面輕鬆投放到電視</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="bg-orange-50 p-6 rounded-xl mt-6">
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">🔥 推薦組合：第四台 + 光纖上網 (Home+ 雙網)</h3>
+                        <p class="text-gray-600 text-sm mb-4">一起辦最划算！免去兩筆帳單的麻煩，享有專案超低月租費，再送影音串流平台免費看。</p>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-700 font-medium">
+                            <li>✓ 費用省一半以上</li>
+                            <li>✓ 單一客服/業務窗口</li>
+                            <li>✓ 裝機一次搞定</li>
+                            <li>✓ 加碼多項首購好禮</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="text-center">
+                    <a href="tel:0970677938" class="inline-flex bg-brand-orange hover:bg-orange-600 text-white px-8 py-3 rounded-full font-bold transition-colors items-center gap-2">
+                        <i data-lucide="phone-call" class="w-5 h-5"></i> 了解雙網超值優惠
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. 監視器 Modal -->
+    <div id="modal-camera" class="fixed inset-0 bg-black/60 z-[100] hidden modal-overlay items-center justify-center p-4 backdrop-blur-sm transition-opacity">
+        <div class="bg-white rounded-2xl w-full max-w-3xl max-h-[90vh] overflow-y-auto shadow-2xl relative">
+            <button onclick="closeModal('modal-camera')" class="absolute top-4 right-4 text-gray-400 hover:text-gray-800 bg-gray-100 hover:bg-gray-200 rounded-full p-2 transition-colors">
+                <i data-lucide="x" class="w-6 h-6"></i>
+            </button>
+            <div class="p-8">
+                <div class="flex items-center gap-4 mb-6 border-b pb-4">
+                    <div class="w-12 h-12 bg-green-500 text-white rounded-xl flex items-center justify-center">
+                        <i data-lucide="shield-check" class="w-6 h-6"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold text-gray-900">智慧防護監視器 (HomeSecurity)</h2>
+                </div>
+                <p class="text-gray-600 mb-6">不論是店面防盜還是居家照護，台灣大寬頻為您建置高畫質的 AI 監控系統，免買斷設備，月租輕鬆無負擔。</p>
+                
+                <div class="grid sm:grid-cols-2 gap-6 mb-8">
+                    <div class="bg-white border-2 border-gray-100 rounded-xl p-5">
+                        <div class="flex items-center gap-3 mb-3">
+                            <i data-lucide="store" class="w-6 h-6 text-green-600"></i>
+                            <h3 class="font-bold text-lg text-gray-900">店家防護 AI 版</h3>
+                        </div>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>• 24小時全時錄影、雲端/記憶卡雙重儲存</li>
+                            <li>• AI 影像辨識：人形偵測、異常入侵告警</li>
+                            <li>• 手機 App 即時多畫面監看</li>
+                            <li>• 竊盜損失補償專案 (依合約規定)</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white border-2 border-gray-100 rounded-xl p-5">
+                        <div class="flex items-center gap-3 mb-3">
+                            <i data-lucide="home" class="w-6 h-6 text-green-600"></i>
+                            <h3 class="font-bold text-lg text-gray-900">居家防護 關懷版</h3>
+                        </div>
+                        <ul class="text-sm text-gray-600 space-y-2">
+                            <li>• 高畫質廣角鏡頭，支援紅外線夜視</li>
+                            <li>• 雙向語音對講，即時關心長輩與寵物</li>
+                            <li>• 異常聲音、移動偵測手機推播通知</li>
+                            <li>• 隱私模式：一鍵關閉鏡頭保障隱私</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-green-50 p-4 rounded-xl flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <p class="text-sm text-gray-700 font-medium">✨ 專案包含：專人到府安裝 + 設備租用 + 終身保固維修 (合約期間內)</p>
+                    <a href="tel:0970677938" class="shrink-0 bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-full font-bold transition-colors flex items-center gap-2">
+                        <i data-lucide="calendar" class="w-4 h-4"></i> 預約免費評估
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 手機版懸浮通話按鈕 (確保客戶滑動頁面時隨時能撥打) -->
+    <a href="tel:0970677938" class="fixed bottom-6 right-6 md:hidden w-14 h-14 bg-brand-orange text-white rounded-full flex items-center justify-center shadow-2xl hover:bg-orange-600 transition-colors z-50">
+        <i data-lucide="phone" class="w-6 h-6 animate-pulse"></i>
+    </a>
+
+    <!-- 初始化 Lucide Icons 與 Modal 邏輯 -->
+    <script>
+        lucide.createIcons();
+
+        // 打開 Modal 函數
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden'; // 鎖定背景捲動
+        }
+
+        // 關閉 Modal 函數
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = ''; // 恢復背景捲動
+        }
+
+        // 點擊 Modal 背景時關閉
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal-overlay')) {
+                event.target.classList.add('hidden');
+                event.target.classList.remove('flex');
+                document.body.style.overflow = '';
+            }
+        }
+    </script>
+</body>
+</html>
